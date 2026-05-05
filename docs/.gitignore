@@ -1,0 +1,53 @@
+# Build directories
+audacity-build/
+build/
+Release/
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+Makefile
+
+# Binaries
+*.so
+*.so.*
+*.dylib
+*.dll
+audacity
+Audacity
+
+# Object files
+*.o
+*.obj
+*.lo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Package files
+*.tar.gz
+*.zip
+Desktop/audacity-openvino-package/
+
+# Conan
+conan_build/
+conan_runner.py.bak
+
+# wxWidgets generated
+wxwin_fetch_*
+
+# Testing
+Testing/
+pytest_cache/

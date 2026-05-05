@@ -1,0 +1,39 @@
+=== PAQUETE PARA GITHUB - AUDACITY CON OPENVINO ===
+
+Ubicación: ~/Desktop/audacity-openvino-package/
+
+CONTENIDO:
+├── src/                    # Código fuente (exportado limpio)
+├── build.sh               # Script de compilación automática
+├── install.sh             # Script de instalación
+├── prepare-repo.sh        # Prepara repositorio para GitHub
+├── README.md              # Documentación principal
+├── .gitignore            # Archivos a ignorar en Git
+└── audacity-openvino-linux-x86_64.tar.gz  # Binario compilado
+
+INSTRUCCIONES RÁPIDAS:
+
+1. SUBIR A GITHUB:
+   cd ~/Desktop/audacity-openvino-package/
+   ./prepare-repo.sh
+   # Seguir instrucciones en pantalla
+
+2. COMPARTIR BINARIO:
+   - Ve a: https://github.com/TU_USUARIO/audacity-openvino/releases
+   - Crea nuevo release: v3.7.1-openvino
+   - Sube: audacity-openvino-linux-x86_64.tar.gz
+
+3. OTROS QUIEREN COMPILAR:
+   git clone https://github.com/TU_USUARIO/audacity-openvino.git
+   cd audacity-openvino
+   ./build.sh
+
+NOTAS:
+- El código NO incluye archivos de build/
+- El binario SÍ está incluido para descarga directa
+- Licencia: GPLv3 (igual que Audacity original)
+- OpenVINO debe instalarse por separado: yay -S openvino-bin
+
+===
+Archivos creados el: $(date)
+===
